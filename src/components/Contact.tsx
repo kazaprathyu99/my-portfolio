@@ -27,7 +27,7 @@ export function Contact() {
          from_email: (form.elements.namedItem('from_email') as HTMLInputElement).value,
          subject: (form.elements.namedItem('subject') as HTMLInputElement).value,
          message: (form.elements.namedItem('message') as HTMLTextAreaElement).value,
-         to_email: 'thirupathireddykapa@gmail.com',
+         to_email: 'kazaprathyu99@gmail.com',
          reply_to: (form.elements.namedItem('from_email') as HTMLInputElement).value,
       };
 

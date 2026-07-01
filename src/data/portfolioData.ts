@@ -1,11 +1,11 @@
 import { Github, Twitter, Linkedin, Instagram, Mail, Code2, Terminal, Monitor, Database } from 'lucide-react';
 
 export const personalInfo = {
-  name: "Thirupathi Reddy Kapa",
+  name: "Prathyusha Kaza",
   role: "Software Engineer",
   // I build exceptional and accessible digital experiences for the web. Specialized in building pixel-perfect, interactive, and performant user interfaces.
   bio: "From building robots to managing cloud infrastructure — a software engineer who loves turning bold ideas into reality.",
-  email: "thirupathireddykapa@gmail.com",
+  email: "kazaprathyu99@gmail.com",
   socials: [
     { name: "GitHub", url: "https://github.com/thirupathireddykr", icon: Github },
     { name: "Twitter", url: "https://twitter.com", icon: Twitter },
@@ -37,17 +37,17 @@ export const skills = [
 export const experience = [
   {
     id: 1,
-    role: "Cloud Infrastructure Developer",
+    role: "System Engineer",
     company: "Tata Consultancy Services",
-    duration: "2025 - Present",
+    duration: "Mar 2022 – Present",
     description: "providing infra for the user requirement",
   },
   {
     id: 2,
-    role: "Associate Analyst",
-    company: "Global Logics",
-    duration: "2024 - 2025",
-    description: "",
+    role: "Business Analyst",
+    company: "Absolin Software Solutions",
+    duration: "Nov 2020 – Nov 2021",
+    description: "Provided required output to clients turning ideas into vision",
   }
 ];
 

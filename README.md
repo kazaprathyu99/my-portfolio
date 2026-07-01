@@ -20,5 +20,5 @@ This portfolio is currently under construction! Please check back soon for updat
 👋 **Connect with Me**  
 In the meantime, feel free to connect with me on:  
 
-- GitHub: [https://github.com/thirupathireddykr](https://github.com/thirupathireddykr)  
-- LinkedIn: [https://www.linkedin.com/in/thirupathireddyk/](https://www.linkedin.com/in/thirupathireddyk/)
+- GitHub: [https://github.com/kazaprathyu99](https://github.com/kazaprathyu99)  
+- LinkedIn: [https://www.linkedin.com/in/prathyusha-k-8985021a0](https://www.linkedin.com/in/prathyusha-k-8985021a0)

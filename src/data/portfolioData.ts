@@ -1,4 +1,5 @@
-import { Github, Twitter, Linkedin, Instagram, Mail, Code2, Terminal, Monitor, Database } from 'lucide-react';
+import { Github, Twitter, Linkedin, Instagram } from "lucide-react";
+//import { Github, Twitter, Linkedin, Instagram, Mail, Code2, Terminal, Monitor, Database } from 'lucide-react';
 
 export const personalInfo = {
   name: "Prathyusha Kaza",
@@ -7,9 +8,9 @@ export const personalInfo = {
   bio: "From building robots to managing cloud infrastructure — a software engineer who loves turning bold ideas into reality.",
   email: "kazaprathyu99@gmail.com",
   socials: [
-    { name: "GitHub", url: "https://github.com/thirupathireddykr", icon: Github },
+    { name: "GitHub", url: "https://github.com/kazaprathyu99", icon: Github },
     { name: "Twitter", url: "https://twitter.com", icon: Twitter },
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/thirupathireddyk/", icon: Linkedin },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/prathyusha-k-8985021a0", icon: Linkedin },
     { name: "Instagram", url: "https://www.instagram.com/thirupathireddy.kr/", icon: Instagram },
   ]
 };
@@ -52,6 +53,17 @@ export const experience = [
 ];
 
 export const projects = [
+  {
+    id: 1,
+    title: "My Portfolio",
+    description:
+      "A responsive portfolio website built using React, TypeScript, Tailwind CSS and Vite.",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1200",
+    techStack: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    githubUrl: "https://github.com/kazaprathyu99/my-portfolio",
+    liveUrl: "#",
+  }
+
   // {
   //   id: 1,
   //   title: "E-Commerce Platform",

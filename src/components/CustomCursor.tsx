@@ -54,10 +54,10 @@ export function CustomCursor() {
       border: "2px solid var(--color-accent)",
       opacity: 0.5,
       transition: {
-         type: "spring",
-         stiffness: 150,
-         damping: 15,
-         mass: 0.5
+        type: "spring",
+        stiffness: 150,
+        damping: 15,
+        mass: 0.5
       }
     },
     hover: {
@@ -69,25 +69,25 @@ export function CustomCursor() {
       border: "2px solid transparent",
       opacity: 0.2,
       transition: {
-         type: "spring",
-         stiffness: 150,
-         damping: 15,
-         mass: 0.5
+        type: "spring",
+        stiffness: 150,
+        damping: 15,
+        mass: 0.5
       }
     }
   };
 
   const dotVariants: Variants = {
-     default: {
-        x: mousePosition.x - 4,
-        y: mousePosition.y - 4,
-        opacity: 1,
-     },
-     hover: {
-        x: mousePosition.x - 4,
-        y: mousePosition.y - 4,
-        opacity: 0,
-     }
+    default: {
+      x: mousePosition.x - 4,
+      y: mousePosition.y - 4,
+      opacity: 1,
+    },
+    hover: {
+      x: mousePosition.x - 4,
+      y: mousePosition.y - 4,
+      opacity: 0,
+    }
   }
 
   return (

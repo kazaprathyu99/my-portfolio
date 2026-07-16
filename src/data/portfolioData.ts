@@ -11,7 +11,7 @@ export const personalInfo = {
     { name: "GitHub", url: "https://github.com/kazaprathyu99", icon: Github },
     { name: "Twitter", url: "https://twitter.com", icon: Twitter },
     { name: "LinkedIn", url: "https://www.linkedin.com/in/prathyusha-k-8985021a0", icon: Linkedin },
-    { name: "Instagram", url: "https://www.instagram.com/thirupathireddy.kr/", icon: Instagram },
+    { name: "Instagram", url: "https://www.instagram.com/_prashya___?igsh=ZzQwbXc0aGZiZWVj", icon: Instagram },
   ]
 };
 
